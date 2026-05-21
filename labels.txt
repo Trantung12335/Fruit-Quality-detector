@@ -1,0 +1,2 @@
+0 Banana_Bad
+1 Banana_Good
